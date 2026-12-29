@@ -1,0 +1,15 @@
+# Python and editor artefacts
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
+# New simulation runs and derived outputs
+/Kalthoff_HHT_TipLocal_AMR_*/
+/borden_at2_explicit_adaptive/
+/rendered_figures/
+/results/paraview_damage/
+*.vtu
+*.pvd
+*.xdmf
+*.h5
