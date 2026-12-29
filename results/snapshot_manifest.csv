@@ -1,0 +1,9 @@
+time_us,node_count,file
+00000.000,7159,damage_snapshots_csv/damage_00000.000us.csv
+00020.000,7159,damage_snapshots_csv/damage_00020.000us.csv
+00025.001,7159,damage_snapshots_csv/damage_00025.001us.csv
+00035.000,9359,damage_snapshots_csv/damage_00035.000us.csv
+00049.999,13941,damage_snapshots_csv/damage_00049.999us.csv
+00065.000,18518,damage_snapshots_csv/damage_00065.000us.csv
+00080.001,22374,damage_snapshots_csv/damage_00080.001us.csv
+00100.000,23571,damage_snapshots_csv/damage_00100.000us.csv
